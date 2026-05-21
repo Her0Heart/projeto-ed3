@@ -1,0 +1,22 @@
+.advice-card {
+  background-color: #f7fafc;
+  border-left: 4px solid #3182ce;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.advice-card h3 {
+  font-size: 0.9rem;
+  color: #718096;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.advice-card p {
+  font-size: 1.25rem;
+  color: #2d3748;
+  font-style: italic;
+}
